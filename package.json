@@ -11,13 +11,13 @@
     "types": "tsc --noEmit"
   },
   "dependencies": {
+    "axios": "1.13.5",
+    "firebase": "^11.1.0",
     "react": "^19.2.1",
     "react-dom": "^19.2.1",
-    "react-router-dom": "^7.1.0",
-    "firebase": "^11.1.0",
-    "zustand": "^5.0.2",
-    "axios": "^1.7.9",
-    "socket.io-client": "^4.8.1"
+    "react-router-dom": "7.13.0",
+    "socket.io-client": "^4.8.1",
+    "zustand": "^5.0.2"
   },
   "devDependencies": {
     "@types/react": "^19.0.6",
